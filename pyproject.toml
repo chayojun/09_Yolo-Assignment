@@ -1,0 +1,11 @@
+[project]
+name = "yolo-stduy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "jupyter>=1.1.1",
+    "ultralytics>=8.3.199",
+    "yt-dlp>=2025.9.5",
+]
